@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qubit_reentrancy_blocked
+#print axioms qubit_underpaid_rejected
+#print axioms qubit_zero_owner_rejected
+#print axioms qubit_mint_preserves_cap
+#print axioms qubit_mint_conserves_supply_diff
+end LeanVerify
